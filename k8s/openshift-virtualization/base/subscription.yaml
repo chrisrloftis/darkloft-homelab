@@ -6,7 +6,7 @@ metadata:
 spec:
   channel: "stable"
   name: kubevirt-hyperconverged
-  startingCSV: kubevirt-hyperconverged-operator.v4.22.16
+  startingCSV: kubevirt-hyperconverged-operator.v4.22.18
   source: redhat-operators
   sourceNamespace: openshift-marketplace
   installPlanApproval: Manual
